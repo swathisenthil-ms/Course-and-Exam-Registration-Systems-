@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225100054
+# Name: Swathi S
+# Date: 28/11/2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="617" height="567" alt="image" src="https://github.com/user-attachments/assets/e083e22f-ad86-4818-823e-5661eb87450f" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="606" height="505" alt="image" src="https://github.com/user-attachments/assets/01ca675a-2c9a-4ade-a27c-b2ba0a739da3" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="712" height="472" alt="image" src="https://github.com/user-attachments/assets/04b94272-2743-4c9b-a260-712449181aaa" />
 
 
 
@@ -81,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="607" height="487" alt="image" src="https://github.com/user-attachments/assets/d46f4c83-b990-4ebb-b8cd-1348fd24c82b" />
 
 
 
@@ -97,6 +101,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="441" height="575" alt="image" src="https://github.com/user-attachments/assets/520a5115-b693-4f0c-81f3-dd5403dda765" />
 
 
 
@@ -118,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="788" height="576" alt="image" src="https://github.com/user-attachments/assets/d6b2b316-4684-4d63-b760-b39572c12985" />
 
 
 
